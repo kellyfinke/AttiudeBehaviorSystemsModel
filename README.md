@@ -6,7 +6,6 @@ This repository contains the code used to generate the results in:
 **A complex systems framework reveals hidden context-dependence of behavior
 transitions**  
 Kelly A. Finke, Kristopher L. Nichols, Elke U. Weber, Corina E. Tarnita  
-Submitted to Science Advances
 
 The model is implemented in Julia and supports both agent-based simulations and analytical exploration of system dynamics.
 
